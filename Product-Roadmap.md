@@ -1,0 +1,17 @@
+# Product Roadmap
+
+## These are the features required to have a marketable product.
+- A user can open the application, type in an address on the map, and select an area that they want to place a pin at.
+- A user can open the application and place a pin based on their location.
+- A user can change local settings to decide their pin placement preference.
+- A user can see an info-window of the pin after placing it down.
+- A user gets automatic refreshes of new pins being placed, without having to manually refresh or restart the app.
+- A user can delete their pin.
+
+
+## These are the features required to be release-ready.
+- All features from above, plus..
+- A user should be able to be linked to a document containing our data privacy policies.
+- A user should have the option to donate, detailing that they would be helping with our server costs.
+- A user's phone identifier should be irreversibly encrypted upon storing it in the database, so that it cannot be reversed to identify a phone.
+- 
