@@ -1,4 +1,4 @@
-# Product Roadmap
+# Product Roadmap (in progress)
 
 ## These are the features required to have a marketable product.
 - A user can open the application, type in an address on the map, and select an area that they want to place a pin at.
