@@ -14,3 +14,5 @@
 - A user should be able to be linked to a document containing our data privacy policies.
 - A user should have the option to donate, detailing that they would be helping with our server costs.
 - A user's phone identifier should be irreversibly encrypted upon storing it in the database, so that it cannot be reversed to identify a phone.
+- A user should be able to walk through a tutorial for how to use the application.
+- A user should be to attach an image to a pin, with faceblurring.
