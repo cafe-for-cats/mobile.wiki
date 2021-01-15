@@ -16,3 +16,4 @@
 - A user should be able to be linked to a document detailing our data privacy/usage policies.
 - A user should have the option to donate, detailing that they would be helping with our server costs.
 - A user is notified of when the pin will expire.
+- A user should be able to report a suspicious pin.
