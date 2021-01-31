@@ -1,4 +1,4 @@
-# Product Roadmap (not yet finalized)
+# Product Roadmap
 
 ## These are the features required to have a marketable product.
 - A user can open the application, type in an address on the map, and select an area that they want to place a pin at.
@@ -17,3 +17,6 @@
 - A user should have the option to donate, detailing that they would be helping with our server costs.
 - A user is notified of when the pin will expire.
 - A user should be able to report a suspicious pin.
+
+
+<sup>This document is not yet finalized<sup>
