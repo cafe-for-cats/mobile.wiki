@@ -10,4 +10,13 @@
 * User can route from their location to a pin
   * Active pins on the map will impact route logic (if there are police in the middle of a route, don't route them through the police)
 
+
+***
+
+* Understanding the needs of the niche:
+  * People at protests will be in a state of heightened awareness, or even shock. The app should be built around these things (revisit 'Add a Pin' mockups).
+  * Users would need up to date location routing based on the pins in their area.
+  * Network performance should be considerate of phone data plan usages.
+  * 
+
 * Should there be a mongodb equivalent of a linkage table for Pins?
