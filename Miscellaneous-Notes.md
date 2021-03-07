@@ -14,9 +14,11 @@
 ***
 
 * Understanding the needs of the niche:
-  * People at protests will be in a state of heightened awareness, or even shock. The app should be built around these things (revisit 'Add a Pin' mockups).
+  * People at protests will be in a state of heightened awareness, or even shock. The app should be built around these things (possibly sacrifice sleek look in favor of usability? also revisit 'Add a Pin' mockups).
   * Users would need up to date location routing based on the pins in their area.
   * Network performance should be considerate of phone data plan usages.
-  * 
+  * Users will need to be aware of the nearby city infrastructure.
+  * Users may be coming in from out of town, being in an unfamiliar place.
+
 
 * Should there be a mongodb equivalent of a linkage table for Pins?
