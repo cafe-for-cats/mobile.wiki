@@ -7,6 +7,8 @@
   * How would this work if somebody isn't using geolocation? Would they have to at least give a zipcode? Would it be of within the viewport of the map (from the clients perspective)?
 * Implement a heatmap for pins (before you get too close to an area, state "12 pins here" so something similar)
 * Implement a filterable list of all pins 
+  * Pins will be filterable based on location, nearby city infrastructure, and time added.
+  * Most likely server-side filtering and pagination(?) because this will be a lot of pins.
 * User can route from their location to a pin
   * Active pins on the map will impact route logic (if there are police in the middle of a route, don't route them through the police)
 
