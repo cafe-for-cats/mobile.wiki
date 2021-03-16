@@ -1,8 +1,7 @@
 <ul>
-  <li>Top level page
+  <li>Mockups
     <ul>
-      <a href="https://github.com/protest-location-pinger/app/wiki/Miscellaneous-Notes"><li>Sub-page</li></a>
-      <li>Sub-page two</li>
+      <a href="https://github.com/protest-location-pinger/app/wiki/Mockups_Pin-List"><li>Pin List</li></a>
     </ul>
 </li>
 </ul>
