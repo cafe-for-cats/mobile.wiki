@@ -1,1 +1,1 @@
-![Startup Splash Screen](https://user-images.githubusercontent.com/11690479/111381330-f08ffe00-867b-11eb-985c-ae1f3d1f4e5f.png)
+[First Download Startup Screen](https://user-images.githubusercontent.com/11690479/111383301-64cba100-867e-11eb-82ed-a575ad67bd32.png)
