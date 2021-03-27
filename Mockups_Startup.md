@@ -1,1 +1,1 @@
-[First Initialization Startup Screen](https://user-images.githubusercontent.com/11690479/111383301-64cba100-867e-11eb-82ed-a575ad67bd32.png)
+[](https://user-images.githubusercontent.com/11690479/111383301-64cba100-867e-11eb-82ed-a575ad67bd32.png)
