@@ -24,3 +24,12 @@ $1.50 per 1000 requests
 ------ Image Hosting ---------
 
 Covered by MongoDB
+
+As protests around the U.S. become more publicized and an increasing amount of people have started getting involved, technology has not kept up with the need of the people for navigating within those hectic environments, as well as the needs of the leaders of those protests to keep organized throughout the chaos.
+
+I'm starting this GoFundMe to support the development of an app I'm creating that will allow individuals within a protest to pin important locations, such as first aid stations, and will allow leaders to more thoroughly communicate the "Who, What, When, Where, and Why" of a protest.
+
+There are two main things I'll need funding for: the paid services required to build the application, and moderators for verifying leaders and organizations.
+
+The services that I'm using for building this are all a "pay-as-you-go", so the cost scales up as the application's usage increases. Because of this, it's hard to give an exact dollar amount for cost until I actually see the usage analytics. Instead, I'll list all the services I'll be using, and their rate. The standard unit is typically 'n' dollars per 1000 requests, broken up per month.
+
