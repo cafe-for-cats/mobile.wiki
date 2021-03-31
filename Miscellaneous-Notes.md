@@ -25,8 +25,13 @@
 
 * Should there be a mongodb equivalent of a linkage table for Pins?
 
+***
 
 *** discord notes ***
+
+Seems more like this app will be for a very specific shared group of people, rather than anyone having access to the information? There’s value in making places like first aid public, but that information could still be used for sabotage. Plus, if somebody downloaded this app, chances are they were told about it.
+
+There should be a screen somewhere about “talk to local leaders in your area about using this app for protests” in the event that they don’t know anybody that uses it.
 
 Each leader can build their own questionnaire to vet people on their own to not only make sure that the wrong people aren’t coming but to make sure people are prepared. Only leaders and organizers can add pins. Leaders can assign roles within the group. 
 
