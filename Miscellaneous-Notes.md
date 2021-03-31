@@ -24,3 +24,10 @@
 
 
 * Should there be a mongodb equivalent of a linkage table for Pins?
+
+
+*** discord notes ***
+
+Each leader can build their own questionnaire to vet people on their own to not only make sure that the wrong people aren’t coming but to make sure people are prepared. Only leaders and organizers can add pins. Leaders can assign roles within the group. 
+
+share group by text???
