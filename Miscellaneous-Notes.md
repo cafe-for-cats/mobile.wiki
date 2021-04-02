@@ -69,9 +69,9 @@ A leader (& organizer?) can share a link to invite others to the protest.
 
 A leader can create a questionnaire for users to fill out upon following the share link (what happens after they fill out the questionnaire? do they have to wait before being admitted?).
 
-An organizer can add new pins or add new protest announcements.
+An organizer can mark important locations or add new protest announcements.
 
-An attendee only can view pins, protest announcements, and protest details.
+An attendee only can view locations, protest announcements, and protest details.
 
 Each pin is private to the protest that it was created for.
 
