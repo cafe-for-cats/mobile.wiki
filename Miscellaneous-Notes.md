@@ -79,9 +79,6 @@ A user can go to a help section where they can find local legal resources.
 
 A user can go to a help section for how to join/find protests, and what to generally expect at them.
 
-
-
-
 how will the "which access right is this user allowed" be made known in the share link? is it safe to share that in the link? i can't storte it in like an admin mamangerk i think. cuz it'll ve a link to people hwo may not have made an acccount. plus thenb the leader will need to know all the usernames.
 
 
