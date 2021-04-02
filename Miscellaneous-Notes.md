@@ -32,6 +32,7 @@
 Seems more like this app will be for a very specific shared group of people, rather than anyone having access to the information? There’s value in making places like first aid public, but that information could still be used for sabotage. So it seems like having everything private would be better. Plus, if somebody downloaded this app, chances are they were told about it. Because of that, there won't be many people who download this and then don't have anywhere to get a questionnaire link/text.
 
 On second thought, if somebody is told about it over the internet, then they have knowledge of the app but no groups around them.
+
 However, if i'm working directly with organizations, such as the BLM chapters or ACLU, then awareness is kinda controlled. 
 
 Even so, there should be a screen somewhere about “talk to local leaders in your area about using this app for protests” in the event that they don’t know anybody that uses it.
@@ -46,9 +47,43 @@ Each leader can build their own questionnaire to vet people on their own to not 
 
 share group by text???
 
-in the end, people will sign up for a specific type of account (i.e. organizing a protest vs attending), for just now tho it'd be easier to hardcode phone ids from people i'm directly working with in a Users mongo collection.
+do i need the phone's identifier for anything or just a username is fine to link and encrypt it? If i'm forcing people to log in.
+
+def want unique usernames.
+
+the leader could share a certain type of link? that link would correspond to the access type that they have.
 
 after getting through the code and questionnaire, the user would have access to view all relevant pins.
 possible long term organization features: announcements, chat
 
 ability to have a "stream" pin? that is, somebody can share their location and use themselves/their phone as an always-up-to-date pin
+
+
+A user can sign up for an account.
+
+A user can create a protest, at which point they will become the "Leader" of the protest.
+
+A leader (& organizer?) can share a link to invite others to the protest.
+
+
+A leader can manage access rights of all invited users, update the protest information, or add new pins or protest announcements.
+
+A leader can create a questionnaire for users to fill out upon following the share link (what happens after they fill out the questionnaire? do they have to wait before being admitted?).
+
+An organizer can add new pins or add new protest announcements.
+
+An attendee only can view pins, protest announcements, and protest details.
+
+
+Each pin is private to the protest that it was created for.
+
+A user can go to a help section where they can find local legal resources.
+
+A user can go to a help section for how to join/find protests, and what to generally expect at them.
+
+
+
+
+how will the "which access right is this user allowed" be made known in the share link? is it safe to share that in the link? i can't storte it in like an admin mamangerk i think. cuz it'll ve a link to people hwo may not have made an acccount. plus thenb the leader will need to know all the usernames.
+
+
