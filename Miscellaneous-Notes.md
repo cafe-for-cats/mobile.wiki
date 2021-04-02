@@ -63,17 +63,15 @@ A user can sign up for an account.
 
 A user can create a protest, at which point they will become the "Leader" of the protest.
 
+A leader can manage access rights of all invited users, update the protest details, or add new pins or protest announcements.
+
 A leader (& organizer?) can share a link to invite others to the protest.
-
-
-A leader can manage access rights of all invited users, update the protest information, or add new pins or protest announcements.
 
 A leader can create a questionnaire for users to fill out upon following the share link (what happens after they fill out the questionnaire? do they have to wait before being admitted?).
 
 An organizer can add new pins or add new protest announcements.
 
 An attendee only can view pins, protest announcements, and protest details.
-
 
 Each pin is private to the protest that it was created for.
 
@@ -86,4 +84,8 @@ A user can go to a help section for how to join/find protests, and what to gener
 
 how will the "which access right is this user allowed" be made known in the share link? is it safe to share that in the link? i can't storte it in like an admin mamangerk i think. cuz it'll ve a link to people hwo may not have made an acccount. plus thenb the leader will need to know all the usernames.
 
+
+Keep it locked from the general public to add info. 
+
+Only organizers, this will halt disinformation but would require you making a checklist on what constitutes a verified, trustworthy organizer.
 
