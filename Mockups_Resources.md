@@ -1,1 +1,1 @@
-![Initial Load](https://user-images.githubusercontent.com/11690479/116768246-19d5d500-aa03-11eb-998a-1d22572df2e1.png)
+![Initial Load](https://user-images.githubusercontent.com/11690479/116791179-952c9a80-aa86-11eb-9d3d-ae6764ec256a.png)
