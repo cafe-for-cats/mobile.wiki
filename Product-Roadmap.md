@@ -18,5 +18,8 @@
 - A user is notified of when the pin will expire.
 - A user should be able to report a suspicious pin.
 
+## These are the features that are the goals for October 31st (tentative):
+- Protest Overview Page (with announcements, map, and chat system)
+
 
 <sup>This document is not yet finalized<sup>
